@@ -1,4 +1,4 @@
-2a0e:b107:ba0::/48,BR,BR-SP,Louveira,13294-312,
+2a0e:b107:ba0::/48,BR,BR-SP,Louveira,
 2a0e:b107:ba1::/48,US,US-CA,Los Angeles,
 2a0e:b107:ba2::/48,IT,IT-FI,Florence,
 2a0e:b107:ba3::/48,CH,CH-ZH,Bern,
@@ -13,6 +13,4 @@
 2a0e:b107:bac::/48,PT,PT-13,Porto,
 2a0e:b107:bad::/48,SM,SM-07,San Marino,
 2a0e:b107:bae::/48,IL,IL-JM,Jerusalem,
-2a0e:b107:baf::/48,AQ,
-2a06:a005:5a7::/48,AQ,
-2a06:1287:1300::/40,BR,BR-SP,Louveira,
+2a0e:b107:baf::/48,TR,TR-34,Istanbul,
